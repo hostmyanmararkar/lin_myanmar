@@ -1,0 +1,423 @@
+html,
+body {
+  overflow-x: hidden;
+  font-family: Raleway,
+    sans-serif;
+}
+
+// h1,
+// h2,
+// h3,
+// h4,
+// h5,
+// h6 {
+//   font-family: Raleway, sans-serif;
+// }
+
+h1 {
+  font-size: 30px;
+}
+
+.lmm-red {
+  color: $lin-myanmar-red;
+  width: 100%;
+}
+
+.lmm-red-bg,
+.router-link-exact-active {
+  background-color: $lin-myanmar-red;
+  color: #fff !important;
+}
+
+.btnMessenger {
+  width: 50px;
+  height: 50px;
+  border-radius: 30%;
+  background-color: #f1f1f1;
+  position: fixed;
+  bottom: 1%;
+  right: 0.5%;
+  box-shadow: 0 5px 15px -5px #00000070;
+  color: #3498db;
+}
+
+.btnMessenger i {
+  line-height: 40px;
+  font-size: 28px;
+  transition: 0.3s linear;
+}
+
+.btnMessenger:hover i {
+  font-size: 30px;
+  color: #fff;
+}
+
+.btnMessenger:hover {
+  background-color: #0078ff;
+}
+
+.zawgyi {
+  font-family: Padauk !important;
+}
+
+.navbar-brand {
+  h1 {
+    font-size: 28px;
+    font-weight: bold;
+    float: left;
+    margin: 15px 0 0 15px;
+    // color: $lin-myanmar-red;
+    color: #fe0000;
+  }
+
+  img {
+    width: 300px;
+    float: none;
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+.navbar-laravel {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.top-bar {
+  background-color: $lin-myanmar-red;
+  padding: 10px 0 4px;
+  color: $white;
+}
+
+.top-bar a {
+  color: $white;
+}
+
+.top-fb {
+  margin-top: -7px;
+}
+
+.top-fb a {
+  font-size: 24px;
+  margin: 0 0 0 15px;
+}
+
+.top-bar a i {
+  transition: all 0.4s;
+}
+
+.top-bar a:hover i {
+  transform: rotate(360deg);
+}
+
+.brand-link {
+  background: #fff;
+  min-height: 70px;
+
+  .brand-image {
+    display: block;
+    margin: 0 auto !important;
+    float: none !important;
+  }
+}
+
+.user-panel img {
+  width: 50px;
+  height: 50px;
+}
+
+.user-panel .info {
+  padding: 15px 5px 5px 10px;
+}
+
+.ck-editor__editable {
+  height: 300px;
+  resize: vertical;
+}
+
+.page-modal-xl {
+  z-index: 9999;
+}
+
+.img_max_width {
+  max-width: 90%;
+}
+
+#myCard {
+  border-radius: 5px;
+  overflow: hidden;
+
+  &:hover {
+    box-shadow: unset !important;
+  }
+}
+
+// Carousel CSS
+.slides .carousel-control-prev {
+  left: -110px;
+}
+
+.slides .carousel-control-next {
+  right: -110px;
+}
+
+input[type="file"] {
+  border: 0px !important;
+}
+
+.btnSocial {
+  display: inline-block;
+  width: 55px;
+  height: 55px;
+  background-color: #f1f1f1;
+  border-radius: 30%;
+  box-shadow: 0 5px 15px -5px #00000070;
+  color: #3498db;
+  overflow: hidden;
+  position: relative;
+}
+
+.btnSocial i {
+  line-height: 45px;
+  font-size: 28px;
+  transition: 0.3s linear;
+}
+
+.btnSocial:hover {
+  background-color: #3498db;
+}
+
+.btnSocial:hover i {
+  color: #fff;
+  font-size: 32px;
+}
+
+.footer {
+  background: #000;
+  font-family: Raleway;
+  padding: 15px 0;
+}
+
+.footer .list-group-item {
+  background: none;
+  text-transform: uppercase;
+}
+
+.footer a {
+  color: $lin-myanmar-red;
+}
+
+// Mover on home page
+.myContents {
+  position: relative;
+  height: calc(120vh - 10vh);
+  /* Should Care */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.masterTop {
+  background-image: url("/imgs/20D9E314-0C05.jpeg");
+  height: 700px;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.titleSpan,
+.buyingText {
+  font-family: "Masterpiece Uni Sans", Padauk, Padauk, Myanmar3, Yunghkio, Parabaik !important;
+}
+
+.banner-text {
+  background: #0000006e;
+  padding: 30px 10px 0;
+  border-radius: 10px;
+  position: relative;
+  bottom: -90px;
+}
+
+.news {
+  .card {
+    transition: all 0.5s;
+  }
+
+  .card:hover {
+    box-shadow: 0 0 0;
+  }
+}
+
+.news-image {
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.form-check-label {
+  margin-right: 15px;
+}
+
+#myCard {
+  transition: 0.3s;
+}
+
+html {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.tech-slideshow {
+  height: 200px;
+  /* max-width: 800px; */
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  transform: translate3d(0, 0, 0);
+}
+
+.tech-slideshow>div {
+  height: 200px;
+  width: 2526px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  transform: translate3d(0, 0, 0);
+}
+
+.tech-slideshow .mover-1 {
+  animation: moveSlideshow 10s linear infinite;
+}
+
+.mover-1 a img {
+  width: 140px;
+  height: 140px;
+  padding: 10px;
+  float: left;
+}
+
+@keyframes moveSlideshow {
+  100% {
+    transform: translateX(-66.6666%);
+  }
+}
+
+.agentsSlide {
+  transition: 0.4s;
+}
+
+.agentsSlide:hover {
+  box-shadow: 2px 2px 15px #000;
+}
+
+ul.navbar-nav.mg-auto {
+  margin: 0 auto;
+}
+
+li.paginate_button {
+  border: 1px solid #dddddd;
+  padding: 5px 15px;
+  margin-top: 5px;
+}
+
+.dataTables_wrapper .row {
+  width: 100%;
+  margin: 0 !important;
+}
+
+.dataTables_wrapper .row .col-sm-12 {
+  padding: 0 !important;
+}
+
+table.dataTable tbody th,
+table.dataTable tbody td {
+  max-width: 215px;
+  overflow-wrap: break-word;
+  padding: 25px 5px !important;
+}
+
+table.dataTable>tbody>tr.child ul.dtr-details {
+  display: inline-block;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+table.dataTable.nowrap th,
+table.dataTable.nowrap td {
+  white-space: normal !important;
+}
+
+table.dataTable.dtr-inline.collapsed>tbody>tr[role="row"]>td:first-child {
+  text-align: right !important;
+}
+
+table.dataTable.dtr-inline.collapsed>tbody>tr[role="row"]>td:first-child:before {
+  top: calc(100% - 60%) !important;
+  top: -moz-calc(100% - 60%) !important;
+  top: -webkit-calc(100% - 60%) !important;
+}
+
+div.dataTables_wrapper div.dataTables_filter label,
+div.dataTables_wrapper div.dataTables_length label {
+  display: block;
+}
+
+div.dataTables_wrapper div.dataTables_filter label {
+  text-align: right !important;
+}
+
+.webgrid-table-hidden {
+  display: none;
+}
+
+.bg-lightgray {
+  background-color: #6c757d30 !important;
+}
+
+.property_card {
+  min-height: 450px;
+
+  .card-img-top {
+    height: 200px;
+  }
+
+  .card-body {
+    min-height: 190px;
+    overflow: hidden;
+    padding-bottom: 0;
+  }
+
+  .card-footer {
+    display: flex;
+    justify-content: center;
+
+    span {
+      margin: 0 5px;
+    }
+  }
+
+  h3 {
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+    width: 100%;
+  }
+
+  ul.property_info {
+    list-style-type: none;
+    padding: 0;
+    font-size: 13px;
+    line-height: 2;
+  }
+}
+
+.pagination {
+  justify-content: center;
+}
+
+.card-title {
+  width: 100% !important;
+}

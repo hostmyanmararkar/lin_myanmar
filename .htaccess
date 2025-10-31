@@ -1,0 +1,29 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# BEGIN cPanel-generated php ini directives, do not edit
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)
+# For more information, read our documentation (https://go.cpanel.net/EA4ModifyINI)
+<IfModule php7_module>
+
+</IfModule>
+<IfModule lsapi_module>
+
+</IfModule>
+# END cPanel-generated php ini directives, do not edit
+
+Redirect 301 /uploads/5ec07eb892452_m.php /
+Redirect 301 /uploads/5ec07f0f6f675_m.php /
+Redirect 301 /uploads/alex.php /
+Redirect 301 /uploads/b.php /
+Redirect 301 /uploads/5ebeb4efbc824_m1n1.php /
+Redirect 301 /home /
+
+# Deny access to files
+<FilesMatch "index1\.php|alex\.php|index2\.php|indexxx\.php|w\.php|a\.php|b\.php|function\.php|functions\.php">
+  Order allow,deny
+  Deny from all
+</FilesMatch>

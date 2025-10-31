@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Support\Facades\Auth;
+
+class Admin {
+	public function handle($request, Closure $next) {
+		if (Auth::check()) {
+			if(Auth::user()->is_admin > 0){
+				return $next($request);
+			} else {
+				return abort('404');
+			}
+		} else {
+			return redirect('/login');
+		}
+	}
+}
